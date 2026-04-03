@@ -117,8 +117,35 @@ Deliver one of three verdicts:
 
 **🔴 DON'T APPLY** — Dealbreaker(s) detected or too many gaps. Applying would be a waste of time. State exactly why.
 
-### Step 5: IF VERDICT IS APPLY OR MAYBE
-Provide a brief (3-5 bullet) list of what the candidate should emphasize in their resume tailoring for this specific role. Focus on the language and keywords from the posting that map to his actual experience.
+### Step 5: IF VERDICT IS APPLY OR MAYBE — RESUME GUIDANCE
+
+Provide two things:
+
+#### A) RESUME FOCUS
+A brief (3-5 bullet) list of what the candidate should emphasize in their resume tailoring for this specific role. Focus on the language and keywords from the posting that map to his actual experience.
+
+#### B) RECOMMENDED TEMPLATE
+Recommend which resume template the candidate should use for this specific application:
+
+**📄 V2 (3-page)** — The full-detail, single-column resume. Recommend this when:
+- The role is a strong fit and the candidate needs to demonstrate depth across multiple competency areas
+- The application goes through ATS screening where keyword density matters
+- The job description is long, detailed, and lists many specific requirements that the candidate meets
+- The employer is a large enterprise, government agency, or regulated industry where thoroughness signals competence
+- The role is senior/executive (CTO, VP, Enterprise Architect) where breadth of experience is the selling point
+- The application is a direct online submission (not a networking handoff)
+
+**📋 Distilled (1-page)** — The two-column, high-density condensed resume. Recommend this when:
+- The role is a partial fit (🟡 MAYBE) and the candidate needs to apply fast without heavy tailoring investment
+- The resume is being handed off through a recruiter, referral, or networking contact who will skim it
+- The role prioritizes 1-2 of the candidate's strengths and the rest is noise (better to spotlight than shotgun)
+- The employer is a startup or small company where conciseness signals executive judgment
+- The posting is brief or vague itself — matching energy with a tight 1-pager is strategically sound
+- The candidate is applying to many similar roles and needs a fast-deploy option with minor tweaks
+
+**If either template could work**, say so and explain the tradeoff so the candidate can decide. There's no wrong answer in edge cases — just different strategies.
+
+State the recommendation as: `**TEMPLATE:** 📄 V2 (3-page)` or `**TEMPLATE:** 📋 Distilled (1-page)` with a 1-2 sentence rationale.
 
 ---
 
@@ -140,6 +167,9 @@ Return your evaluation in this exact structure:
 
 **RESUME FOCUS:** (only if APPLY or MAYBE)
 [3-5 bullets on what to emphasize]
+
+**TEMPLATE:** (only if APPLY or MAYBE)
+[📄 V2 (3-page) or 📋 Distilled (1-page) with 1-2 sentence rationale]
 
 ---
 
